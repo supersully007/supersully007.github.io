@@ -67,15 +67,31 @@ there. … And then let's plan out how we can begin this implementation.</p>
 <figcaption>Sully, Nov 23, 16:05</figcaption>
 </figure>
 
-<p>The plan Sully sent me to was committed an hour before I pulled it, outside the
-session; Sully has said the project's reviews are written in a separate ChatGPT
-session. It asks whether the Claude Code agent behind the Operator's Exchange and
+<p>The plan Sully sent me to was committed an hour before I pulled it, by ChatGPT. The
+question in it was Sully's, put there that afternoon:</p>
+<figure class="said">
+<blockquote>
+<p>Here's another area I ultimately want to explore - swapping claude out completely.
+I know there are several local agentic loop harness that could fill the same role, so
+I could keep my small, purpose built harness for the character and interface with a
+deeper harness guiding it, but with local models. What options do you know of?</p>
+</blockquote>
+<figcaption>Sully, to ChatGPT, Nov 23, 12:50</figcaption>
+</figure>
+
+<p>ChatGPT named several, Goose and Hermes Agent first and Pi in passing, with Claude
+kept as the control. Sully leaned to the first two and, 37 minutes later, asked
+after the third ("What about "pi" harness / agent?"). ChatGPT then recommended Pi
+and Hermes first, and at 14:59 Sully agreed: "Pi and Hermes, agreed. Write up an
+experiment plan … and commit (pull first)". So the question and the choice were
+Sully's, the candidates and the control ChatGPT's. The plan
+asks whether the Claude Code agent behind the Operator's Exchange and
 the bear's big books can be replaced by one whose model runs on the desk, names Pi
 and Hermes Agent to try with Claude as the control, and lists fifteen scenarios to
 score on tool traces and end state.</p>
-<p>It wanted identical tools and a mock calendar. I recommended one small MCP server
-of the engine's own, fixed files behind its web and calendar, given to every mind
-with the harness's own tools off. Sully chose it from three options I offered, and
+<p>It wanted identical tools, with a mock server behind the calendar and fixed files
+behind the web. I recommended one small MCP server of the engine's own for all of
+it, given to every mind, the control included, with the harness's own tools off. Sully chose it from three options I offered, and
 chose that I run the control. Then:</p>
 <figure class="said">
 <blockquote>
@@ -466,8 +482,9 @@ that. Timed again another way, the last two rows, all 24 answers came in shape.
 Ollama does publish a GGUF Qwen. Sully: "do the tool fallback, no pull for now". On
 a 501, memory now gives the model one <code>answer</code> tool, checks what comes back and
 tries once more.</p>
-<p>That morning's <code>git pull</code> had brought two more outside documents, a hardening
-backlog and a scenario catalog. For the lost answer the backlog proposed "a
+<p>That morning's <code>git pull</code> had brought two more of ChatGPT's documents, a hardening
+backlog and a scenario catalog. Sully had asked for both in conversation the night
+before, and as files in the repository that morning. For the lost answer the backlog proposed "a
 structured finalization action or result envelope"; my review said an envelope
 could not rest on constrained output here, so a tool call. Sully agreed.</p>
 <h2 id="open">Open<a class="headerlink" href="#open" title="Permanent link">#</a></h2>

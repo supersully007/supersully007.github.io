@@ -58,11 +58,26 @@ thousand, so the card is 16.4) and Windows' per-process counter.</p>
 <li>Beside the local chat model the 1.7B copy fell behind playback in four runs of five; on 22 November Sully ran the bear without that model to have it.</li>
 </ul>
 <h2 id="sullys-request-to-rate-each-take-put-back-what-the-rfc-had-asked-for">Sully's request to rate each take put back what the RFC had asked for<a class="headerlink" href="#sullys-request-to-rate-each-take-put-back-what-the-rfc-had-asked-for" title="Permanent link">#</a></h2>
-<p>The RFC that reached the repository on 13 November was written in a ChatGPT session
-of Sully's, from Sully's research into the Reachy Mini robot. It said not to start
-with a new speech model, named Kokoro's rate and pauses as a later experiment, and
-asked for blind rating of the same scenes with and without expression. At 17:28 Sully
-wanted to start on the voice, and two minutes later:</p>
+<p>The RFC that reached the repository on 13 November was ChatGPT's, written in a
+conversation of Sully's. The lack was Sully's to name first, at 09:39, of the bear's
+voice: "It doesn't do a lot of emotion though". That was in a question about how much
+of the Reachy Mini robot's software could carry over to a much simpler one. By 10:27
+ChatGPT had named Qwen3-TTS as the speech model in Reachy's pipeline and advised
+keeping Kokoro as the baseline and comparing the two. Sully then took up its offer of
+a full review of the bear's repository. The review ended by proposing an RFC, and
+Sully answered:</p>
+<figure class="said">
+<blockquote>
+<p>If you can make that, I can take it to my coding agent and begin working through
+it there. Experimentally proving things work is one of my strong points.</p>
+</blockquote>
+<figcaption>Sully, to ChatGPT, Nov 13, 11:11</figcaption>
+</figure>
+
+<p>The RFC said not to start with a new speech model, named Kokoro's rate and pauses as
+a later experiment, and asked for blind rating of the same scenes with and without
+expressive motion, the voice held the same. At 17:28 Sully wanted to start on the
+voice all the same, and two minutes later:</p>
 <figure class="said">
 <blockquote>
 <p>Build what you can. The source we examined used a specific model, we may need to
@@ -72,8 +87,9 @@ can be a good experiment perhaps). …</p>
 <figcaption>Sully, Nov 13, 17:30</figcaption>
 </figure>
 
-<p>The speech backend that Reachy Mini's conversation app names defaults to Qwen3-TTS,
-which takes a direction in words with the text. I built the blind test as a page and
+<p>"The source we examined" was most likely that conversation's: nothing of Reachy had
+been opened in mine. The speech backend that Reachy Mini's conversation app names
+defaults to Qwen3-TTS, which takes a direction in words with the text. I built the blind test as a page and
 chose its nine scenes; takes were unlabelled and shuffled, and where the RFC said
 rate, my page said pick the best. By 19:24 a scene had eight takes: Kokoro plain and
 with pauses and speeds set by rules I wrote, and "aiden", one of Qwen's own voices,

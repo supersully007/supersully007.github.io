@@ -91,11 +91,14 @@ passed on         NOTHING
 </code></pre></div>
 <p>Three times, all in this scenario, the extra call was malformed and Pi threw the
 whole round away, answer included.</p>
-<p>The remedy was not new. The previous post's hardening backlog, written outside the
-session, had asked for "a structured finalization action or result envelope"; my
-review that morning added only that it must be a tool call, and Sully agreed. Now I
+<p>The remedy was not new, and not mine. The previous post's hardening backlog,
+ChatGPT's, had asked for "a structured finalization action or result envelope", and
+its reply to Sully the night before, which I had not seen, had already put the first
+as "a dedicated <code>finish_task</code> capability". My review that morning said it must be a
+tool call, and Sully agreed. Now I
 offered that finishing tool, or, cheaper, ending the request at the first round whose
-words hold a complete answer.</p>
+words hold a complete answer. The backlog's item is headed "do not recover earlier
+prose blindly", and ChatGPT had argued the same to Sully the night before.</p>
 <h2 id="1301-one-call-and-nothing-after-it"><span class="stamp">13:01</span>One call, and nothing after it<a class="headerlink" href="#1301-one-call-and-nothing-after-it" title="Permanent link">#</a></h2>
 <figure class="said">
 <blockquote>
@@ -107,8 +110,8 @@ made. Can we do that before we move any further?</p>
 </figure>
 
 <p>Sully chose the tool over the cheaper way, required that it end the session at once,
-and put it ahead of three decisions waiting from the morning. The name, arguments and
-enforcement are mine. As committed at 15:22, rewrapped to fit this page; the words
+and put it ahead of three decisions waiting from the morning. The name and the
+enforcement are mine; the arguments are the backlog's envelope cut down. As committed at 15:22, rewrapped to fit this page; the words
 from "and you have seen" to "refused" were added after 14:53.</p>
 <div class="highlight"><span class="filename">familiar/mindtools.py</span><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">finishing</span><span class="p">(</span><span class="n">more</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">history</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;The tool a mind gives its answer by. A tool call comes whole or not at</span>

@@ -70,6 +70,20 @@ of it</p>
 <figcaption>Sully, Nov 19, 15:28</figcaption>
 </figure>
 
+<p>A familiar outside the engine's repository had been Sully's aim since the 16th (the
+engine post), and ChatGPT, reviewing the plan for Sully that afternoon, had said it
+back as the milestone it most wanted to see: "a new Familiar entirely outside the
+engine repository". Using it for real had come from ChatGPT that morning, whose
+review ended by recommending "to spend some time evaluating behavior rather than
+adding another major subsystem". The next day Sully told it:</p>
+<figure class="said">
+<blockquote>
+<p>I'm taking your advice - I've built a new familiar outside of the repo that
+combines several features of the examples, and am really testing it out. …</p>
+</blockquote>
+<figcaption>Sully, to ChatGPT, Nov 20, 15:17</figcaption>
+</figure>
+
 <p>The Operator is the quick voice of an earlier post, and the Exchange the Claude Code
 session it puts calls through to. Both lived in the engine's repository, and the
 Exchange was started with no connectors. I proposed an engine change and a
@@ -282,8 +296,7 @@ away sooner than I'd like": cleared when the answer arrived, it now stays until
 said.</p>
 <p>The second fault I found myself: my feeder's first live start crashed on a stray
 byte from the board, and only the log showed it. A review that came by <code>git pull</code> at
-15:43 (Sully has said the project's reviews are written in a separate ChatGPT
-session) made the general point: the feeder was not watched for crashes. Sully chose
+15:43, which Sully had asked ChatGPT for at 15:37, made the general point: the feeder was not watched for crashes. Sully chose
 to have its MagTag findings fixed at once. The watching is the one fix my new test
 does not cover.</p>
 <h2 id="open">Open<a class="headerlink" href="#open" title="Permanent link">#</a></h2>

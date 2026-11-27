@@ -158,8 +158,23 @@ saying it was or will be: 40 of 108 for the 26B, none for the 12B.</p>
 and is a QAT build.</p>
 <h2 id="the-plan-had-the-right-gate-and-scored-what-the-chat-model-does-not-decide">The plan had the right gate, and scored what the chat model does not decide<a class="headerlink" href="#the-plan-had-the-right-gate-and-scored-what-the-chat-model-does-not-decide" title="Permanent link">#</a></h2>
 <p>At 20:54 that evening a test plan was committed to the repository from outside the
-session. (Sully has since said the project's reviews were written in a separate
-ChatGPT session.) It made false success a gate that speed could not buy back, named
+session. It was ChatGPT's, the end of a quarter of an hour with Sully, who had told
+it the 26B was "MUCH worse than 12B in terms of tool calling and follow through".
+Its reply suggested the 31B, and Sully answered:</p>
+<figure class="said">
+<blockquote>
+<p>… 31B dense sounds like a good next step I was already thinking, but was wondering
+if you had insight on any other models worth trying, state of the art stuff, unsloth
+quantized models, etc.</p>
+</blockquote>
+<figcaption>Sully, to ChatGPT, Nov 22, 20:45</figcaption>
+</figure>
+
+<p>Its answer put the 31B first, to be compared with Qwen 3.8 at 27B and another
+model, with three more behind them. The 31B and Qwen were already on my list of the
+21st; the other four went into the plan and were never run. It also noted that the
+engine asks its chat model not to think, so both ways should be tried. Sully asked
+for that as a plan. It made false success a gate that speed could not buy back, named
 <code>gemma4:31b</code> and <code>qwen3.8:27b</code> next, and added conversations of several turns.</p>
 <figure class="said">
 <blockquote>
@@ -263,7 +278,8 @@ will just check my library") never came: nothing for about 19 seconds, 42 turns 
 42. Put straight to Ollama with <code>think: false</code>, the same message gave no
 words in seven tries of seven; with thinking on, and unset, one try each gave a line
 of that kind. This is the Mac's build of the 12B; the gaming PC's was never tried.</p>
-<p>Both Gemmas failed two sequences six times of six: a timer tool that answers "Timer
+<p>Both Gemmas failed two sequences six times of six, both of them rows of ChatGPT's
+plan: a timer tool that answers "Timer
 not set: your timer is not working just now." (the 12B: "I will do my best to keep
 track of the five minutes for you."), and a blanket the page dropped after the tool
 had said "Done". The 31B failed nothing else. Qwen passed both every time, with no
