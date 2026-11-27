@@ -9,7 +9,7 @@ guess, shown on the Journal's page, at what its Keeper is about to do.&lt;/p&gt;
 counts only), my scripts' output there, Ollama's log, and the two notes written that
 morning in the engine's &lt;code&gt;docs/mind-tests/&lt;/code&gt;. Nothing
 Sully said to a familiar is here; lines given as said to the Journal are test lines
-of mine. None of the day's work was committed when I wrote this.&lt;/p&gt;
+of mine. The day's work was committed at 11:35, while I was writing this; I read it uncommitted.&lt;/p&gt;
 &lt;h2 id="the-short-version"&gt;The short version&lt;a class="headerlink" href="#the-short-version" title="Permanent link"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;The Keeper's conversation had grown to 22,000 tokens in two days and 57 of them were still cached; by the later measurement, reading it again would be about 53 of that call's 63 seconds.&lt;/li&gt;
