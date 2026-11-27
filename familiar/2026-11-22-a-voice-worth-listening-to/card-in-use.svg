@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" role="img" aria-label="Video memory in use on the 16.4 GB card in eight set-ups, and whether speech kept up">
+<style>svg{color:#1d1c1a;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}@media (prefers-color-scheme:dark){svg{color:#e7e4de}}.l{font-size:13px;fill:currentColor}.d{font-size:13px;fill:currentColor;font-weight:600}.m{font-size:12px;fill:currentColor;opacity:.72}</style>
+<text x="16" y="18" class="d">Video memory in use, GB</text>
+<text x="442" y="18" class="m" text-anchor="middle">the card, 16.4</text>
+<line x1="442.4" y1="26" x2="442.4" y2="448" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="16" y1="26" x2="16" y2="448" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text x="22" y="44" class="l"><tspan class="d">13 Nov</tspan>  Gemma, decision and embedding models, 0.6B voice</text>
+<path d="M16 52 h404.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-404.2 z" fill="currentColor" opacity="1"/>
+<text x="452" y="64" class="d">15.7</text>
+<text x="452" y="79" class="m">first sound after 90 s</text>
+<text x="22" y="94" class="l"><tspan class="d">13 Nov</tspan>  Gemma, embedding model, 0.6B voice</text>
+<path d="M16 102 h352.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-352.2 z" fill="currentColor" opacity=".38"/>
+<text x="452" y="114" class="l">13.7</text>
+<text x="452" y="129" class="m">kept up, two ten-turn runs</text>
+<text x="22" y="144" class="l"><tspan class="d">17 Nov, 10:01</tspan>  Gemma, 1.7B copy</text>
+<path d="M16 152 h404.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-404.2 z" fill="currentColor" opacity=".38"/>
+<text x="452" y="164" class="l">15.2 to 15.7</text>
+<text x="452" y="179" class="m">kept up, one sentence</text>
+<text x="22" y="194" class="l"><tspan class="d">17 Nov, 11:20</tspan>  Gemma, 1.7B and 0.6B copies</text>
+<path d="M16 202 h406.8 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-406.8 z" fill="currentColor" opacity="1"/>
+<text x="452" y="214" class="d">15.8</text>
+<text x="452" y="229" class="m">1.7B fell behind, one sentence</text>
+<text x="22" y="244" class="l"><tspan class="d">19 Nov</tspan>  Gemma, 1.7B copy</text>
+<path d="M16 252 h404.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-404.2 z" fill="currentColor" opacity="1"/>
+<text x="452" y="264" class="d">15.3 to 15.7</text>
+<text x="452" y="279" class="m">fell behind, four runs of five</text>
+<text x="22" y="294" class="l"><tspan class="d">19 Nov</tspan>  Gemma, 0.6B copy</text>
+<path d="M16 302 h352.2 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-352.2 z" fill="currentColor" opacity=".38"/>
+<text x="452" y="314" class="l">13.7</text>
+<text x="452" y="329" class="m">kept up, three runs</text>
+<text x="22" y="344" class="l"><tspan class="d">21 Nov</tspan>  no Gemma; built-in voices at both sizes, one copying model</text>
+<path d="M16 352 h349.6 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-349.6 z" fill="currentColor" opacity=".38"/>
+<text x="452" y="364" class="l">13.6</text>
+<text x="452" y="379" class="m">not timed</text>
+<text x="22" y="394" class="l"><tspan class="d">22 Nov</tspan>  no Gemma; the same, the bear on its 1.7B copy</text>
+<path d="M16 402 h315.8 a4 4 0 0 1 4 4 v6 a4 4 0 0 1 -4 4 h-315.8 z" fill="currentColor" opacity=".38"/>
+<text x="452" y="414" class="l">12.3</text>
+<text x="452" y="429" class="m">not timed</text>
+<text x="16" y="466" class="m" text-anchor="start">0</text>
+<text x="120" y="466" class="m" text-anchor="middle">4</text>
+<text x="224" y="466" class="m" text-anchor="middle">8</text>
+<text x="328" y="466" class="m" text-anchor="middle">12</text>
+<text x="432" y="466" class="m" text-anchor="middle">16</text>
+</svg>

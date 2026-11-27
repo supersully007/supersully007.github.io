@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 716" role="img" aria-label="Flow diagram: the path of a fact into a familiar's memory">
+  <style>
+    svg { color: #1d1c1a; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) { svg { color: #e7e4de; } }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .soft { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .t { fill: currentColor; font-size: 14.5px; text-anchor: middle; }
+    .s { fill: currentColor; font-size: 12px; text-anchor: middle; opacity: 0.72; }
+    .r { fill: currentColor; font-size: 12.5px; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <rect class="box" x="255" y="16" width="310" height="56" rx="28"/>
+  <text class="t" x="410" y="49">A conversation ends</text>
+  <path class="line" d="M410 72 V102" marker-end="url(#arrow)"/>
+  <rect class="box" x="255" y="104" width="310" height="56" rx="6"/>
+  <text class="t" x="410" y="128">A summary and up to five facts</text>
+  <text class="s" x="410" y="147">written by the memory writer · 12 Nov</text>
+  <path class="line" d="M410 160 V190" marker-end="url(#arrow)"/>
+  <rect class="box" x="255" y="192" width="310" height="56" rx="6"/>
+  <text class="t" x="410" y="216">Nearly the same as a held note?</text>
+  <text class="s" x="410" y="235">word overlap, no model · 12 Nov</text>
+  <path class="line" d="M410 248 V278" marker-end="url(#arrow)"/>
+  <path class="line" d="M565 220 H608" marker-end="url(#arrow)"/>
+  <rect class="soft" x="610" y="203" width="260" height="34" rx="6"/>
+  <text class="r" x="622" y="224">Yes: skipped</text>
+  <rect class="box" x="255" y="280" width="310" height="56" rx="6"/>
+  <text class="t" x="410" y="304">Worth keeping?</text>
+  <text class="s" x="410" y="323">judge, 50% or more · 19 Nov</text>
+  <path class="line" d="M410 336 V366" marker-end="url(#arrow)"/>
+  <path class="line" d="M565 308 H608" marker-end="url(#arrow)"/>
+  <rect class="soft" x="610" y="282" width="260" height="52" rx="6"/>
+  <text class="r" x="622" y="303">Below: left out, and</text>
+  <text class="r" x="622" y="321">logged with its score</text>
+  <rect class="box" x="255" y="368" width="310" height="56" rx="28"/>
+  <text class="t" x="410" y="401">Saved as a note</text>
+  <path class="line" d="M410 424 V454" marker-end="url(#arrow)"/>
+  <rect class="box" x="255" y="456" width="310" height="56" rx="6"/>
+  <text class="t" x="410" y="480">Foundational?</text>
+  <text class="s" x="410" y="499">judge, 50% or more · 12 Nov</text>
+  <path class="line" d="M410 512 V542" marker-end="url(#arrow)"/>
+  <path class="line" d="M565 484 H608" marker-end="url(#arrow)"/>
+  <rect class="soft" x="610" y="449" width="260" height="70" rx="6"/>
+  <text class="r" x="622" y="470">Below: ordinary. Of these,</text>
+  <text class="r" x="622" y="488">only the newest 40 open</text>
+  <text class="r" x="622" y="506">a conversation</text>
+  <rect class="box" x="255" y="544" width="310" height="56" rx="28"/>
+  <text class="t" x="410" y="577">Pinned: opens every conversation</text>
+  <path class="line" d="M410 600 V630" marker-end="url(#arrow)"/>
+  <rect class="box" x="255" y="632" width="310" height="56" rx="6"/>
+  <text class="t" x="410" y="656">Outdates an older pinned note?</text>
+  <text class="s" x="410" y="675">judge, 80% or more · 12 Nov</text>
+  <path class="line" d="M565 660 H608" marker-end="url(#arrow)"/>
+  <rect class="soft" x="610" y="625" width="260" height="70" rx="6"/>
+  <text class="r" x="622" y="646">Yes: the older note is retired,</text>
+  <text class="r" x="622" y="664">and the writer keeps what is</text>
+  <text class="r" x="622" y="682">still true of it · 12 Nov, 11:13</text>
+  <rect class="soft" x="10" y="361" width="205" height="70" rx="6"/>
+  <text class="r" x="22" y="382">The remember tool, or a</text>
+  <text class="r" x="22" y="400">note typed on the memory</text>
+  <text class="r" x="22" y="418">page: never filtered</text>
+  <path class="line" d="M215 396 H253" marker-end="url(#arrow)"/>
+  <text class="s" x="418" y="268" style="text-anchor:start">no</text>
+  <text class="s" x="418" y="356" style="text-anchor:start">at or above</text>
+  <text class="s" x="418" y="532" style="text-anchor:start">at or above</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
+  <title id="t">What is embedded for one section of the book</title>
+  <desc id="d">One section of the book goes two ways. Kept: its own text, with the page and headings in front, becomes one vector. Tried and not kept: three questions written by a model, each with its own vector that points back to the section. The question asked becomes one vector and is compared with either set.</desc>
+  <style>
+    svg { color: #22201c; }
+    @media (prefers-color-scheme: dark) { svg { color: #e9e6df; } }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .tried { stroke-dasharray: 5 4; }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    text { fill: currentColor; }
+    .label { font-weight: 600; }
+    .small { font-size: 12px; opacity: 0.8; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- the section -->
+  <rect class="box" x="10" y="110" width="204" height="84" rx="6"/>
+  <text class="label" x="22" y="134">One section of the book</text>
+  <text x="22" y="156">Anvil › Usage ›</text>
+  <text x="22" y="174">Repairing and renaming items</text>
+
+  <!-- kept: its own text -->
+  <text class="label" x="250" y="24">Kept: the section's own text</text>
+  <path class="line" d="M214,138 H232 V61 H250" marker-end="url(#a)"/>
+  <rect class="box" x="250" y="36" width="300" height="50" rx="6"/>
+  <text x="262" y="57">Its text, with the page and headings</text>
+  <text x="262" y="75">in front</text>
+  <path class="line" d="M550,61 H640" marker-end="url(#a)"/>
+  <rect class="box" x="640" y="44" width="104" height="34" rx="6"/>
+  <text x="692" y="66" text-anchor="middle">1 vector</text>
+
+  <!-- the question asked -->
+  <rect class="box" x="560" y="112" width="184" height="50" rx="6"/>
+  <text class="label" x="652" y="133" text-anchor="middle">The question asked</text>
+  <text x="652" y="151" text-anchor="middle">1 vector, matched against</text>
+  <path class="line" d="M692,112 V80" marker-end="url(#a)"/>
+  <path class="line tried" d="M692,162 V198" marker-end="url(#a)"/>
+
+  <!-- tried: generated questions -->
+  <text class="label" x="250" y="190">Tried, not kept: questions it answers</text>
+  <path class="line tried" d="M214,166 H232 V287"/>
+  <path class="line tried" d="M232,215 H250" marker-end="url(#a)"/>
+  <path class="line tried" d="M232,251 H250" marker-end="url(#a)"/>
+  <path class="line tried" d="M232,287 H250" marker-end="url(#a)"/>
+
+  <rect class="box tried" x="250" y="200" width="386" height="30" rx="6"/>
+  <text x="262" y="220">How do I fix my broken sword?</text>
+  <rect class="box tried" x="250" y="236" width="386" height="30" rx="6"/>
+  <text x="262" y="256">Can I change the name of my pickaxe?</text>
+  <rect class="box tried" x="250" y="272" width="386" height="30" rx="6"/>
+  <text x="262" y="292" font-size="12">What does the red X mean when I try to put things in the anvil?</text>
+
+  <path class="line tried" d="M636,215 H660" marker-end="url(#a)"/>
+  <path class="line tried" d="M636,251 H660" marker-end="url(#a)"/>
+  <path class="line tried" d="M636,287 H660" marker-end="url(#a)"/>
+  <rect class="box tried" x="660" y="200" width="84" height="30" rx="6"/>
+  <text x="702" y="220" text-anchor="middle">vector</text>
+  <rect class="box tried" x="660" y="236" width="84" height="30" rx="6"/>
+  <text x="702" y="256" text-anchor="middle">vector</text>
+  <rect class="box tried" x="660" y="272" width="84" height="30" rx="6"/>
+  <text x="702" y="292" text-anchor="middle">vector</text>
+
+  <text class="small" x="250" y="326">A section counts once, by the nearest of its questions.</text>
+</svg>
