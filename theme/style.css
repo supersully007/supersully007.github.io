@@ -65,6 +65,9 @@ a { color: var(--me); text-decoration-thickness: 1px; text-underline-offset: 0.1
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 2px solid var(--me); outline-offset: 2px; border-radius: 2px; }
 
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: 0.4rem 0.7rem; z-index: 10; }
+
 .masthead, main, .colophon {
   width: min(100% - 2.5rem, var(--measure));
   margin-inline: auto;
@@ -195,7 +198,8 @@ a:hover { text-decoration-thickness: 2px; }
 .standfirst { font-size: 1.2rem; line-height: 1.45; color: var(--muted); margin: 0.9rem 0 0; text-wrap: pretty; }
 
 .prose > * { margin-block: 0 1.1rem; }
-.prose p, .prose li { text-wrap: pretty; hyphens: auto; }
+.prose p, .prose li { text-wrap: pretty; }
+.prose :not(pre) > code { white-space: nowrap; }
 .prose h2 {
   position: relative;
   font-size: 1.35rem;
