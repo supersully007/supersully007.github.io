@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 592" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+  <title id="t">What was the engine and what was a familiar's folder on 18 November</title>
+  <desc id="d">On the left, the engine: hearing, the turn, decision questions with slots for a familiar's kind and name, speech, memory, seven tools, numbered actions, the page, the camera and a check of a folder. On the right, two folders the engine reads. The bear's holds its plain facts, its persona, wake phrase, two blanket tools and blanket rules, its drawn face, its stories and its data; it too may use a cloud model. Marlowe's holds its plain facts, its persona, wake phrase and five tools, its face with lights and note, the clip its voice is copied from, and its data with the note, lights and meanings. Below, what belongs to the machine and to no familiar.</desc>
+  <style>
+    svg { color: #22201c; }
+    @media (prefers-color-scheme: dark) { svg { color: #e9e6df; } }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .dash { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    text { fill: currentColor; }
+    .label { font-weight: 600; font-size: 14px; }
+    .b { font-weight: 600; }
+    .small { opacity: 0.8; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- the engine -->
+  <rect class="box" x="10" y="20" width="292" height="486" rx="6"/>
+  <text class="label" x="24" y="46">The engine</text>
+  <text class="small" x="24" y="64">familiar/, web/ and run.py</text>
+
+  <text x="24" y="96"><tspan class="b">Hearing</tspan>: the wake phrase, the end of</text>
+  <text x="24" y="112">speech, speech to text</text>
+
+  <text x="24" y="140"><tspan class="b">The turn</tspan>: the chat model, local or cloud,</text>
+  <text x="24" y="156">and its tool calls in order</text>
+
+  <text x="24" y="184"><tspan class="b">Decision questions</tspan>, with {kind} and</text>
+  <text x="24" y="200">{name} left for each familiar to fill</text>
+
+  <text x="24" y="228"><tspan class="b">Speech</tspan>: voices, pauses and speed,</text>
+  <text x="24" y="244">the mouth's timing</text>
+
+  <text x="24" y="272"><tspan class="b">Memory</tspan> between conversations</text>
+
+  <text x="24" y="300"><tspan class="b">Seven tools</tspan>: wake_after, look,</text>
+  <text x="24" y="316">remember, recall, list_library,</text>
+  <text x="24" y="332">read_aloud, look_up</text>
+
+  <text x="24" y="360"><tspan class="b">Actions</tspan>: each numbered, and reported</text>
+  <text x="24" y="376">done or dropped by whatever shows it</text>
+
+  <text x="24" y="404"><tspan class="b">The page</tspan>, and the same messages for</text>
+  <text x="24" y="420">a client with no face</text>
+
+  <text x="24" y="448"><tspan class="b">The camera</tspan>, one familiar at a time</text>
+
+  <text x="24" y="476"><tspan class="b">A check</tspan> that holds a folder to the</text>
+  <text x="24" y="492">written contract</text>
+
+  <!-- what crosses -->
+  <path class="line" d="M440,134 H304" marker-end="url(#a)"/>
+  <path class="line" d="M440,384 H304" marker-end="url(#a)"/>
+  <text class="b" x="371" y="196" text-anchor="middle">The engine reads</text>
+  <text class="b" x="371" y="212" text-anchor="middle">from each folder</text>
+  <text class="small" x="371" y="236" text-anchor="middle">the plain facts</text>
+  <text class="small" x="371" y="252" text-anchor="middle">PERSONA, WAKE</text>
+  <text class="small" x="371" y="268" text-anchor="middle">TOOLS, SIGHT</text>
+  <text class="small" x="371" y="284" text-anchor="middle">hooks it may give</text>
+  <text class="small" x="371" y="300" text-anchor="middle">the face, if it has one</text>
+
+  <!-- the bear -->
+  <rect class="box" x="440" y="20" width="350" height="228" rx="6"/>
+  <text class="label" x="454" y="46">The bear</text>
+  <text class="small" x="540" y="46">characters/bear/</text>
+
+  <text class="b" x="454" y="76">familiar.toml</text>
+  <text x="540" y="76">“a talking teddy bear”; port 8767;</text>
+  <text x="540" y="92">camera, library, book; may use cloud</text>
+
+  <text class="b" x="454" y="118">character.py</text>
+  <text x="540" y="118">persona; “hey georgie bear”; tools</text>
+  <text x="540" y="134">cover_face, uncover_face; no hiding</text>
+  <text x="540" y="150">twice, no looking while covered;</text>
+  <text x="540" y="166">the reveal; where its blanket is</text>
+
+  <text class="b" x="454" y="192">face.html</text>
+  <text x="540" y="192">the drawn bear and its blanket</text>
+
+  <text class="b" x="454" y="214">library/</text>
+  <text x="540" y="214">stories to read aloud</text>
+
+  <text class="b" x="454" y="236">data/</text>
+  <text x="540" y="236">memory, logs, pictures, settings</text>
+
+  <!-- Marlowe -->
+  <rect class="box" x="440" y="262" width="350" height="244" rx="6"/>
+  <text class="label" x="454" y="288">Marlowe</text>
+  <text class="small" x="540" y="288">characters/marlowe/</text>
+
+  <text class="b" x="454" y="318">familiar.toml</text>
+  <text x="540" y="318">“a desk assistant called Marlowe”;</text>
+  <text x="540" y="334">port 8765; a camera; may use a cloud</text>
+  <text x="540" y="350">model, and send it pictures if ticked</text>
+
+  <text class="b" x="454" y="376">character.py</text>
+  <text x="540" y="376">persona; “okay marlowe”; tools</text>
+  <text x="540" y="392">show_note, set_light, name_light,</text>
+  <text x="540" y="408">set_face_colours, reset_face_colours</text>
+
+  <text class="b" x="454" y="434">face.html</text>
+  <text x="540" y="434">face, four lights, note, countdown</text>
+
+  <text class="b" x="454" y="456">voices/</text>
+  <text x="540" y="456">the clip its voice is copied from</text>
+
+  <text class="b" x="454" y="478">data/</text>
+  <text x="540" y="478">the same, and the note, the lights</text>
+  <text x="540" y="494">and their meanings</text>
+
+  <!-- the machine's -->
+  <rect class="dash" x="10" y="522" width="780" height="60" rx="6"/>
+  <text x="24" y="546"><tspan class="b">Beside the engine, the machine's and no familiar's:</tspan> the passcode, the cloud key, books/, models/, out/.</text>
+  <text class="small" x="24" y="566">One command starts a service for each familiar, at its own port. The speech program reads the same folders for clips.</text>
+</svg>

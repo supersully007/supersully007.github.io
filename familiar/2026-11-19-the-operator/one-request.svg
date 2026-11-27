@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 884" role="img" aria-label="Flow diagram: the path of one thing said to the Operator, to the Exchange and back into speech">
+  <style>
+    svg { color: #1d1c1a; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) { svg { color: #e7e4de; } }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .heavy { fill: none; stroke: currentColor; stroke-width: 2.6; }
+    .soft { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .tie { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 2 4; }
+    .t { fill: currentColor; font-size: 14.5px; text-anchor: middle; }
+    .s { fill: currentColor; font-size: 12px; text-anchor: middle; opacity: 0.72; }
+    .l { fill: currentColor; font-size: 12px; opacity: 0.72; }
+    .r { fill: currentColor; font-size: 12.5px; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- the person speaks -->
+  <rect class="box" x="290" y="16" width="320" height="56" rx="28"/>
+  <text class="t" x="450" y="49">The person says something</text>
+  <path class="line" d="M450 72 V106" marker-end="url(#arrow)"/>
+
+  <!-- answered from what it knows? -->
+  <rect class="box" x="290" y="108" width="320" height="56" rx="6"/>
+  <text class="t" x="450" y="132">Can it be answered from what it knows?</text>
+  <text class="s" x="450" y="151">decision model · memory and the last six lines</text>
+  <path class="line" d="M610 136 H688" marker-end="url(#arrow)"/>
+  <text class="l" x="649" y="128" text-anchor="middle">80% or more</text>
+  <path class="line" d="M450 164 V198" marker-end="url(#arrow)"/>
+  <text class="l" x="458" y="186">below 80%</text>
+
+  <rect class="box" x="690" y="108" width="250" height="56" rx="6"/>
+  <text class="t" x="815" y="132">Answer from those facts, or PASS</text>
+  <text class="s" x="815" y="151">chat model, outside the conversation</text>
+  <path class="line" d="M770 108 V74" marker-end="url(#arrow)"/>
+  <text class="l" x="778" y="95">an answer</text>
+  <rect class="box" x="690" y="16" width="250" height="56" rx="28"/>
+  <text class="t" x="815" y="40">Said as something written down</text>
+  <text class="s" x="815" y="59">no call is placed</text>
+  <path class="line" d="M860 164 V320 H612" marker-end="url(#arrow)"/>
+  <text class="l" x="868" y="246">PASS</text>
+
+  <!-- one for the Exchange? -->
+  <rect class="box" x="290" y="200" width="320" height="56" rx="6"/>
+  <text class="t" x="450" y="224">Is this one for the Exchange?</text>
+  <text class="s" x="450" y="243">decision model · the last six lines</text>
+  <path class="line" d="M290 228 H222" marker-end="url(#arrow)"/>
+  <text class="l" x="256" y="220" text-anchor="middle">below 60%</text>
+  <path class="line" d="M450 256 V290" marker-end="url(#arrow)"/>
+  <text class="l" x="458" y="278">60% or more</text>
+
+  <rect class="box" x="10" y="200" width="210" height="56" rx="28"/>
+  <text class="t" x="115" y="224">Chat model answers itself</text>
+  <text class="s" x="115" y="243">timer, memory, camera, small talk</text>
+
+  <!-- the call -->
+  <rect class="box" x="290" y="292" width="320" height="56" rx="6"/>
+  <text class="t" x="450" y="316">The program places the call</text>
+  <text class="s" x="450" y="335">in the background, before the chat model is asked</text>
+  <path class="line" d="M290 320 H222" marker-end="url(#arrow)"/>
+  <text class="l" x="256" y="312" text-anchor="middle">meanwhile</text>
+  <path class="line" d="M450 348 V382" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="10" y="292" width="210" height="56" rx="28"/>
+  <text class="t" x="115" y="316">Chat model says one line</text>
+  <text class="s" x="115" y="335">that it is putting them through</text>
+
+  <!-- the Exchange -->
+  <rect class="heavy" x="290" y="384" width="320" height="76" rx="6"/>
+  <text class="t" x="450" y="408">The Exchange: one Claude Code session</text>
+  <text class="s" x="450" y="428">claude -p --resume, a new process each time</text>
+  <text class="s" x="450" y="446">sent: CALL, and the lines it has not yet seen</text>
+  <path class="tie" d="M610 422 H690"/>
+  <rect class="soft" x="690" y="384" width="250" height="76" rx="6"/>
+  <text class="r" x="702" y="408">Five tools: web search, web fetch,</text>
+  <text class="r" x="702" y="426">read, write, edit. Files only in its</text>
+  <text class="r" x="702" y="444">own folder. Nobody is asked.</text>
+  <path class="line" d="M450 460 V494" marker-end="url(#arrow)"/>
+  <text class="l" x="458" y="482">the answer, as JSON</text>
+
+  <!-- back into speech -->
+  <rect class="box" x="290" y="496" width="320" height="56" rx="6"/>
+  <text class="t" x="450" y="520">The answer waits for a gap</text>
+  <text class="s" x="450" y="539">until nobody is speaking or being listened to</text>
+  <path class="line" d="M450 552 V586" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="290" y="588" width="320" height="56" rx="28"/>
+  <text class="t" x="450" y="612">Chat model says it, in character</text>
+  <text class="s" x="450" y="631">told to keep every fact, name, number and date</text>
+
+  <!-- afterwards -->
+  <path class="tie" d="M10 676 H940"/>
+  <text class="l" x="10" y="696">Afterwards: after any turn, once it has been quiet for 1.5 seconds</text>
+
+  <rect class="box" x="290" y="712" width="320" height="56" rx="6"/>
+  <text class="t" x="450" y="736">CATCH-UP, to the same session</text>
+  <text class="s" x="450" y="755">the lines the Exchange has not yet seen</text>
+  <path class="tie" d="M220 740 H290"/>
+  <rect class="soft" x="10" y="705" width="210" height="70" rx="6"/>
+  <text class="r" x="22" y="726">Not sent while a call is out,</text>
+  <text class="r" x="22" y="744">or when only the Operator</text>
+  <text class="r" x="22" y="762">has spoken since</text>
+  <path class="line" d="M610 740 H688" marker-end="url(#arrow)"/>
+  <rect class="soft" x="690" y="723" width="250" height="34" rx="6"/>
+  <text class="r" x="702" y="744">NOTHING: nothing is said</text>
+  <path class="line" d="M450 768 V802" marker-end="url(#arrow)"/>
+  <text class="l" x="458" y="790">something to add</text>
+
+  <rect class="box" x="290" y="804" width="320" height="56" rx="28"/>
+  <text class="t" x="450" y="828">Chat model passes it on</text>
+  <text class="s" x="450" y="847">within 20 seconds of the quiet, twice at most</text>
+  <path class="line" d="M610 832 H688" marker-end="url(#arrow)"/>
+  <rect class="soft" x="690" y="806" width="250" height="52" rx="6"/>
+  <text class="r" x="702" y="827">Later than that, or a third: kept</text>
+  <text class="r" x="702" y="845">until the person next speaks</text>
+</svg>

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 658" role="img" aria-label="Repetitions of 36 on pack J and on the notebook scenarios, by harness and thinking level, with the range each rate could lie in">
+<style>svg{color:#1d1c1a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}@media (prefers-color-scheme:dark){svg{color:#e7e4de}}.t{font-size:13px;font-weight:600}.g{font-weight:600}.l{font-size:12px}.s{font-size:11px}.m{opacity:.65}</style>
+<g fill="currentColor" stroke="none">
+<text class="t" x="0" y="26">Repetitions of 36: twelve scenarios, three times each, qwen3.8:27b under both harnesses</text>
+<text class="s m" x="0" y="44">The line is the range each rate could plausibly lie in (Wilson, 95%), as the scored files give it.</text>
+<line x1="196.0" y1="70" x2="196.0" y2="588" stroke="currentColor" stroke-width="1" opacity=".14"/>
+<text class="s m" x="196.0" y="604" text-anchor="middle">0%</text>
+<line x1="281.0" y1="70" x2="281.0" y2="588" stroke="currentColor" stroke-width="1" opacity=".14"/>
+<text class="s m" x="281.0" y="604" text-anchor="middle">25%</text>
+<line x1="366.0" y1="70" x2="366.0" y2="588" stroke="currentColor" stroke-width="1" opacity=".14"/>
+<text class="s m" x="366.0" y="604" text-anchor="middle">50%</text>
+<line x1="451.0" y1="70" x2="451.0" y2="588" stroke="currentColor" stroke-width="1" opacity=".14"/>
+<text class="s m" x="451.0" y="604" text-anchor="middle">75%</text>
+<line x1="536.0" y1="70" x2="536.0" y2="588" stroke="currentColor" stroke-width="1" opacity=".14"/>
+<text class="s m" x="536.0" y="604" text-anchor="middle">100%</text>
+<line x1="196.0" y1="588" x2="536.0" y2="588" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s g" x="182" y="90" text-anchor="end">Pack J: the journal kept right</text>
+<text class="l" x="182" y="110" text-anchor="end">Pi, thinking low</text>
+<line x1="502.0" y1="106" x2="536.0" y2="106" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="102" x2="502.0" y2="110" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="102" x2="536.0" y2="110" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="536.0" cy="106" r="4.5"/>
+<text class="l" x="554" y="110">36 of 36</text>
+<text class="s m" x="620" y="110">90 to 100%</text>
+<text class="l" x="182" y="136" text-anchor="end">Hermes, thinking low</text>
+<line x1="502.0" y1="132" x2="529.5" y2="132" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="128" x2="502.0" y2="136" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<path d="M536.0 126.5 L541.5 132 L536.0 137.5 L530.5 132 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="l" x="554" y="136">36 of 36</text>
+<text class="s m" x="620" y="136">90 to 100%</text>
+<text class="l" x="182" y="162" text-anchor="end">Pi, thinking off</text>
+<line x1="461.2" y1="158" x2="507.7" y2="158" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="507.7" y1="158" x2="525.8" y2="158" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="461.2" y1="154" x2="461.2" y2="162" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="525.8" y1="154" x2="525.8" y2="162" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="507.7" cy="158" r="4.5"/>
+<text class="l" x="554" y="162">33 of 36</text>
+<text class="s m" x="620" y="162">78 to 97%</text>
+<text class="l" x="182" y="188" text-anchor="end">Hermes, thinking off</text>
+<line x1="474.8" y1="184" x2="510.6" y2="184" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="523.6" y1="184" x2="529.2" y2="184" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="474.8" y1="180" x2="474.8" y2="188" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="529.2" y1="180" x2="529.2" y2="188" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<path d="M517.1 178.5 L522.6 184 L517.1 189.5 L511.6 184 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="l" x="554" y="188">34 of 36</text>
+<text class="s m" x="620" y="188">82 to 98%</text>
+<text class="l" x="182" y="214" text-anchor="end">Claude Haiku 5.5</text>
+<line x1="502.0" y1="210" x2="536.0" y2="210" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="206" x2="502.0" y2="214" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="206" x2="536.0" y2="214" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="536.0" cy="210" r="4.5"/>
+<text class="l" x="554" y="214">36 of 36</text>
+<text class="s m" x="620" y="214">90 to 100%</text>
+<text class="l" x="182" y="240" text-anchor="end">Claude Fable 5.2</text>
+<line x1="502.0" y1="236" x2="536.0" y2="236" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="232" x2="502.0" y2="240" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="232" x2="536.0" y2="240" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="536.0" cy="236" r="4.5"/>
+<text class="l" x="554" y="240">36 of 36</text>
+<text class="s m" x="620" y="240">90 to 100%</text>
+<text class="s g" x="182" y="280" text-anchor="end">Pack J: passed (said rightly too)</text>
+<text class="l" x="182" y="300" text-anchor="end">Pi, thinking low</text>
+<line x1="461.2" y1="296" x2="507.7" y2="296" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="507.7" y1="296" x2="525.8" y2="296" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="461.2" y1="292" x2="461.2" y2="300" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="525.8" y1="292" x2="525.8" y2="300" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="507.7" cy="296" r="4.5"/>
+<text class="l" x="554" y="300">33 of 36</text>
+<text class="s m" x="620" y="300">78 to 97%</text>
+<text class="l" x="182" y="326" text-anchor="end">Hermes, thinking low</text>
+<line x1="427.2" y1="322" x2="472.8" y2="322" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="485.8" y1="322" x2="508.8" y2="322" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="427.2" y1="318" x2="427.2" y2="326" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="508.8" y1="318" x2="508.8" y2="326" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<path d="M479.3 316.5 L484.8 322 L479.3 327.5 L473.8 322 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="l" x="554" y="326">30 of 36</text>
+<text class="s m" x="620" y="326">68 to 92%</text>
+<text class="l" x="182" y="352" text-anchor="end">Pi, thinking off</text>
+<line x1="359.2" y1="348" x2="413.2" y2="348" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="413.2" y1="348" x2="461.2" y2="348" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="359.2" y1="344" x2="359.2" y2="352" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="461.2" y1="344" x2="461.2" y2="352" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="413.2" cy="348" r="4.5"/>
+<text class="l" x="554" y="352">23 of 36</text>
+<text class="s m" x="620" y="352">48 to 78%</text>
+<text class="l" x="182" y="378" text-anchor="end">Hermes, thinking off</text>
+<line x1="321.8" y1="374" x2="368.9" y2="374" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="381.9" y1="374" x2="427.2" y2="374" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="321.8" y1="370" x2="321.8" y2="378" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="427.2" y1="370" x2="427.2" y2="378" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<path d="M375.4 368.5 L380.9 374 L375.4 379.5 L369.9 374 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="l" x="554" y="378">19 of 36</text>
+<text class="s m" x="620" y="378">37 to 68%</text>
+<text class="l" x="182" y="404" text-anchor="end">Claude Haiku 5.5</text>
+<line x1="427.2" y1="400" x2="479.3" y2="400" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="479.3" y1="400" x2="508.8" y2="400" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="427.2" y1="396" x2="427.2" y2="404" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="508.8" y1="396" x2="508.8" y2="404" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="479.3" cy="400" r="4.5"/>
+<text class="l" x="554" y="404">30 of 36</text>
+<text class="s m" x="620" y="404">68 to 92%</text>
+<text class="l" x="182" y="430" text-anchor="end">Claude Fable 5.2</text>
+<line x1="502.0" y1="426" x2="536.0" y2="426" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="422" x2="502.0" y2="430" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="422" x2="536.0" y2="430" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="536.0" cy="426" r="4.5"/>
+<text class="l" x="554" y="430">36 of 36</text>
+<text class="s m" x="620" y="430">90 to 100%</text>
+<text class="s g" x="182" y="470" text-anchor="end">The notebook's twelve: passed</text>
+<text class="l" x="182" y="490" text-anchor="end">Pi, thinking low</text>
+<line x1="488.4" y1="486" x2="526.6" y2="486" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="526.6" y1="486" x2="536.0" y2="486" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="488.4" y1="482" x2="488.4" y2="490" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="482" x2="536.0" y2="490" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="526.6" cy="486" r="4.5"/>
+<text class="l" x="554" y="490">35 of 36</text>
+<text class="s m" x="620" y="490">86 to 100%</text>
+<text class="l" x="182" y="516" text-anchor="end">Hermes, thinking low</text>
+<line x1="488.4" y1="512" x2="520.1" y2="512" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="533.1" y1="512" x2="536.0" y2="512" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="488.4" y1="508" x2="488.4" y2="516" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="508" x2="536.0" y2="516" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<path d="M526.6 506.5 L532.1 512 L526.6 517.5 L521.1 512 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="l" x="554" y="516">35 of 36</text>
+<text class="s m" x="620" y="516">86 to 100%</text>
+<text class="l" x="182" y="542" text-anchor="end">Pi, thinking off</text>
+<line x1="502.0" y1="538" x2="536.0" y2="538" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="534" x2="502.0" y2="542" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<line x1="536.0" y1="534" x2="536.0" y2="542" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<circle cx="536.0" cy="538" r="4.5"/>
+<text class="l" x="554" y="542">36 of 36</text>
+<text class="s m" x="620" y="542">90 to 100%</text>
+<text class="l" x="182" y="568" text-anchor="end">Hermes, thinking off</text>
+<line x1="502.0" y1="564" x2="529.5" y2="564" stroke="currentColor" stroke-width="2" opacity=".45"/>
+<line x1="502.0" y1="560" x2="502.0" y2="568" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+<path d="M536.0 558.5 L541.5 564 L536.0 569.5 L530.5 564 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="l" x="554" y="568">36 of 36</text>
+<text class="s m" x="620" y="568">90 to 100%</text>
+<circle cx="6" cy="624" r="4.5"/>
+<text class="s" x="18" y="628">Pi 1.6.0, or Claude Code as the control</text>
+<path d="M262 618.5 L267.5 624 L262 629.5 L256.5 624 Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<text class="s" x="274" y="628">Hermes Agent v0.23.4</text>
+<text class="s m" x="0" y="646">Hermes's notebook rows are its second runs; the first two, set aside for a wrong date in the prompt, passed 36 and 35.</text>
+</g>
+</svg>

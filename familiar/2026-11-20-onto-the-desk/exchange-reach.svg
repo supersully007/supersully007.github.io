@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" role="img" aria-label="Diagram: what the Exchange may use during one call, what it is not allowed, and how its files are committed">
+  <style>
+    svg { color: #1d1c1a; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) { svg { color: #e7e4de; } }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .soft { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .t { fill: currentColor; font-size: 14.5px; text-anchor: middle; }
+    .s { fill: currentColor; font-size: 12px; text-anchor: middle; opacity: 0.72; }
+    .l { fill: currentColor; font-size: 12px; opacity: 0.72; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="20" y="20" width="240" height="70" rx="6"/>
+  <text class="t" x="140" y="50">The Operator</text>
+  <text class="s" x="140" y="70">answers small things itself</text>
+
+  <path class="line" d="M260 42 H338" marker-end="url(#arrow)"/>
+  <text class="s" x="299" y="34">a call</text>
+
+  <rect class="box" x="340" y="20" width="520" height="70" rx="6"/>
+  <text class="t" x="600" y="50">The Exchange: Claude Code, with nobody to ask</text>
+  <text class="s" x="600" y="70">started for this one call · resumes one conversation · exits</text>
+
+  <path class="line" d="M490 90 V130" marker-end="url(#arrow)"/>
+  <text class="l" x="498" y="114">allowed</text>
+  <path class="line" d="M745 90 V130" marker-end="url(#arrow)"/>
+  <text class="l" x="737" y="114" style="text-anchor:end">not allowed</text>
+
+  <rect class="box" x="370" y="132" width="240" height="50" rx="6"/>
+  <text class="t" x="490" y="153">Web search, web fetch</text>
+  <text class="s" x="490" y="171">and ToolSearch · 20 Nov</text>
+  <rect class="box" x="370" y="192" width="240" height="50" rx="6"/>
+  <text class="t" x="490" y="213">Read, Write, Edit</text>
+  <text class="s" x="490" y="231">only inside the files folder</text>
+  <rect class="box" x="370" y="252" width="240" height="50" rx="6"/>
+  <text class="t" x="490" y="273">Nine calendar tools, each named</text>
+  <text class="s" x="490" y="291">loaded on demand · 20 Nov</text>
+
+  <rect class="soft" x="630" y="132" width="230" height="50" rx="6"/>
+  <text class="t" x="745" y="162">Any command, git included</text>
+  <rect class="soft" x="630" y="192" width="230" height="50" rx="6"/>
+  <text class="t" x="745" y="222">Files outside the folder</text>
+  <rect class="soft" x="630" y="252" width="230" height="50" rx="6"/>
+  <text class="t" x="745" y="273">Every other connector</text>
+  <text class="s" x="745" y="291">account's and machine's · 20 Nov</text>
+
+  <path class="line" d="M340 72 H300 V205 H262" marker-end="url(#arrow)"/>
+  <text class="l" x="292" y="128" style="text-anchor:end">its answer</text>
+
+  <rect class="box" x="20" y="150" width="240" height="110" rx="6"/>
+  <text class="t" x="140" y="178">The engine</text>
+  <text class="s" x="140" y="200">takes a last line “COMMIT: …”</text>
+  <text class="s" x="140" y="218">off the answer, then commits</text>
+  <text class="s" x="140" y="236">what changed in the folder</text>
+
+  <path class="line" d="M140 260 V298" marker-end="url(#arrow)"/>
+  <rect class="box" x="20" y="300" width="240" height="52" rx="26"/>
+  <text class="t" x="140" y="331">The Operator says the answer</text>
+</svg>

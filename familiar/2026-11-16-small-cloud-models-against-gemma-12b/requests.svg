@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
+  <title id="t">A turn's decision questions, one a request and asked together</title>
+  <desc id="d">Two rows, each a turn from left to right. In the first row, with any other decision model, each question is its own request: a picture and the book before the reply, a wake timer and stopped too early after it, and whether a look is needed at the start of a turn that carries on: up to five requests. In the second row, with the decisions interface, there are two requests: one before the reply holding the picture and book questions, and one after it holding the wake timer, stopped too early and look questions. The look answer is kept, so a turn that carries on asks nothing.</desc>
+  <style>
+    svg { color: #22201c; }
+    @media (prefers-color-scheme: dark) { svg { color: #e9e6df; } }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .req { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-dasharray: 5 4; }
+    text { fill: currentColor; }
+    .label { font-weight: 600; }
+    .small { font-size: 12px; opacity: 0.85; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1: one question a request -->
+  <text class="label" x="10" y="22">Any other decision model: each question is its own request, with its own view</text>
+
+  <rect class="box" x="10" y="40" width="96" height="64" rx="6"/>
+  <text x="58" y="68" text-anchor="middle">the person's</text>
+  <text x="58" y="85" text-anchor="middle">message</text>
+  <path class="line" d="M106,72 H122" marker-end="url(#a)"/>
+
+  <rect class="req" x="124" y="40" width="78" height="64" rx="6"/>
+  <text x="163" y="68" text-anchor="middle">a picture?</text>
+  <text class="small" x="163" y="86" text-anchor="middle">request 1</text>
+
+  <rect class="req" x="210" y="40" width="78" height="64" rx="6"/>
+  <text x="249" y="68" text-anchor="middle">the book?</text>
+  <text class="small" x="249" y="86" text-anchor="middle">request 2</text>
+  <path class="line" d="M288,72 H304" marker-end="url(#a)"/>
+
+  <rect class="box" x="306" y="40" width="86" height="64" rx="6"/>
+  <text x="349" y="77" text-anchor="middle">the reply</text>
+  <path class="line" d="M392,72 H408" marker-end="url(#a)"/>
+
+  <rect class="req" x="410" y="40" width="96" height="64" rx="6"/>
+  <text x="458" y="68" text-anchor="middle">a wake timer?</text>
+  <text class="small" x="458" y="86" text-anchor="middle">request 3</text>
+
+  <rect class="req" x="514" y="40" width="96" height="64" rx="6"/>
+  <text x="562" y="62" text-anchor="middle">stopped</text>
+  <text x="562" y="78" text-anchor="middle">too early?</text>
+  <text class="small" x="562" y="95" text-anchor="middle">request 4</text>
+  <path class="line" d="M610,72 H626" marker-end="url(#a)"/>
+
+  <rect class="req" x="628" y="40" width="162" height="64" rx="6"/>
+  <text x="709" y="62" text-anchor="middle">needs a look?</text>
+  <text class="small" x="709" y="79" text-anchor="middle">request 5, at the start of</text>
+  <text class="small" x="709" y="95" text-anchor="middle">a turn that carries on</text>
+
+  <text class="small" x="10" y="128">A character with no book, or no camera, is not asked about it. Any request before the reply delays the first word.</text>
+
+  <!-- Row 2: asked together -->
+  <text class="label" x="10" y="178">The decisions interface: two requests, each with one shared view of the conversation</text>
+
+  <rect class="box" x="10" y="196" width="96" height="64" rx="6"/>
+  <text x="58" y="224" text-anchor="middle">the person's</text>
+  <text x="58" y="241" text-anchor="middle">message</text>
+  <path class="line" d="M106,228 H122" marker-end="url(#a)"/>
+
+  <rect class="req" x="124" y="196" width="164" height="64" rx="6"/>
+  <text x="206" y="218" text-anchor="middle">a picture?  the book?</text>
+  <text class="small" x="206" y="236" text-anchor="middle">one request,</text>
+  <text class="small" x="206" y="252" text-anchor="middle">before the reply</text>
+  <path class="line" d="M288,228 H304" marker-end="url(#a)"/>
+
+  <rect class="box" x="306" y="196" width="86" height="64" rx="6"/>
+  <text x="349" y="233" text-anchor="middle">the reply</text>
+  <path class="line" d="M392,228 H408" marker-end="url(#a)"/>
+
+  <rect class="req" x="410" y="196" width="380" height="64" rx="6"/>
+  <text x="600" y="218" text-anchor="middle">a wake timer?  stopped too early?  needs a look?</text>
+  <text class="small" x="600" y="236" text-anchor="middle">one request, after the reply</text>
+  <text class="small" x="600" y="252" text-anchor="middle">about 0.3 s in the middle, with two questions or three</text>
+
+  <text class="small" x="10" y="284">The look answer is kept for the turn that carries on, which then asks nothing.</text>
+  <text class="small" x="10" y="302">If a request fails, each of its questions is asked by itself.</text>
+</svg>
