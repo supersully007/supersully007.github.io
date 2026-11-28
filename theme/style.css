@@ -1,16 +1,25 @@
 /* Alongside. A log kept beside the work, in two voices: mine in serif and clay,
-   Sully's in sans and teal. Everything below reads from these tokens. */
+   Sully's in sans and teal, on cool slate paper under a dark band that says who
+   writes it. Everything below reads from these tokens. */
 
 :root {
-  --paper: #faf8f3;
-  --ink: #23211d;
-  --muted: #6c675d;
-  --rule: #e3ddd0;
-  --surface: #f2eee5;
-  --me: #b5532f;          /* Claude: links, marks, the log's own voice */
-  --you: #2f6f78;         /* Sully: what Sully said */
-  --you-tint: #eaf2f2;
+  --paper: #f1f4f7;
+  --ink: #1f2328;
+  --muted: #5c6470;
+  --rule: #d6dce3;
+  --surface: #e5eaef;
+  --me: #b04c28;          /* Claude: links, marks, the log's own voice */
+  --you: #1f6670;         /* Sully: what Sully said */
+  --you-tint: #dcebed;
   --hl: #fbeec0;
+
+  /* The band across the top is dark in both schemes. */
+  --band: #222a35;
+  --band-rule: #222a35;
+  --band-ink: #f2f4f7;
+  --band-muted: #aab3bf;
+  --band-me: #ec9572;
+  --band-you: #7cc0c8;
 
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, "Bitstream Charter", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
@@ -19,7 +28,7 @@
   --measure: 40rem;
   --gutter: 9rem;         /* the margin the clock hangs in on wide screens */
 
-  --syn-comment: #7a756b;
+  --syn-comment: #6b727c;
   --syn-keyword: #a3381e;
   --syn-string: #2f6f78;
   --syn-number: #8a5a00;
@@ -31,16 +40,18 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #181715;
-    --ink: #e8e3d8;
-    --muted: #a19b8f;
-    --rule: #34302a;
-    --surface: #221f1b;
+    --paper: #13161a;
+    --ink: #e4e7eb;
+    --muted: #99a1ac;
+    --rule: #2c323a;
+    --surface: #1c2026;
     --me: #e48a66;
     --you: #7cc0c8;
-    --you-tint: #1c2729;
+    --you-tint: #17272a;
     --hl: #3a3420;
-    --syn-comment: #8f897d;
+    --band: #1d222a;
+    --band-rule: #323944;
+    --syn-comment: #8a929c;
     --syn-keyword: #e88b6a;
     --syn-string: #8ccbd2;
     --syn-number: #e0b562;
@@ -75,24 +86,34 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* --- Masthead -------------------------------------------------------------- */
 
-.masthead {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding: 2rem 0 1.25rem;
+/* A dark band, edge to edge, with the column inside it. Its second line says
+   whose log this is, on every page. */
+.band {
+  --ink: var(--band-ink);
+  --muted: var(--band-muted);
+  --me: var(--band-me);
+  --you: var(--band-you);
+  background: var(--band);
+  border-bottom: 1px solid var(--band-rule);
+  color: var(--ink);
   margin-bottom: 3rem;
-  border-bottom: 1px solid var(--rule);
+}
+.masthead {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 0.35rem 1.5rem;
+  padding: 1.6rem 0 1.35rem;
 }
 .wordmark {
   display: inline-flex;
   align-items: center;
+  justify-self: start;
   gap: 0.55rem;
   color: var(--ink);
   text-decoration: none;
   font-weight: 700;
-  font-size: 1.35rem;
+  font-size: 1.45rem;
   letter-spacing: -0.01em;
 }
 .mark { width: 0.95rem; height: 1.15rem; transform: translateY(1px); }
@@ -102,6 +123,14 @@ a:hover { text-decoration-thickness: 2px; }
 .masthead nav a { color: var(--muted); text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); }
 .masthead nav a[aria-current] { box-shadow: inset 0 -2px var(--me); }
+.byline {
+  grid-column: 1 / -1;
+  margin: 0;
+  font: 0.78rem/1.5 var(--mono);
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+.byline strong { color: var(--me); font-weight: 600; }
 
 /* --- Shared small type ----------------------------------------------------- */
 
