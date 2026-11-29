@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" role="img" aria-labelledby="t d">
+<title id="t">Sequences wholly right against time to first sound, thinking off and on, for three chat models</title>
+<desc id="d">Each model is two points joined by a line: a hollow point with thinking off and a filled point with thinking on. gemma4:12b goes from 39 of 90 right to 75 at 5.2 seconds; its thinking-off point, at 1.4 seconds, and its line are dashed, because that median covers only the 47 of its 90 first turns that made any sound. gemma4:31b goes from 78 at 2.1 seconds to 79 at 8.3 seconds. qwen3.8:27b goes from 86 at 2.2 seconds to 89 at 3.8 seconds with thinking at low.</desc>
+<style>svg{color:#1d1c1a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}svg{color:#e4e7eb}.t{font-size:14.5px;font-weight:600}.l{font-size:14px}.s{font-size:12.5px}.m{opacity:.65}</style>
+<g fill="currentColor" stroke="none">
+<text class="s m" x="78" y="22">Sequences wholly right, of 90</text>
+<circle cx="402" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+<text class="s" x="412" y="22">thinking off</text>
+<line x1="502" y1="18" x2="530" y2="18" stroke="currentColor" stroke-width="2"/>
+<circle cx="540" cy="18" r="5.5"/>
+<text class="s" x="551" y="22">thinking on (Qwen: low)</text>
+<line x1="78" y1="356.0" x2="698" y2="356.0" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+<text class="s m" x="68" y="360.0" text-anchor="end">30</text>
+<line x1="78" y1="281.0" x2="698" y2="281.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="68" y="285.0" text-anchor="end">45</text>
+<line x1="78" y1="206.0" x2="698" y2="206.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="68" y="210.0" text-anchor="end">60</text>
+<line x1="78" y1="131.0" x2="698" y2="131.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="68" y="135.0" text-anchor="end">75</text>
+<line x1="78" y1="56.0" x2="698" y2="56.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="68" y="60.0" text-anchor="end">90</text>
+<line x1="78.0" y1="356" x2="78.0" y2="360" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s m" x="78.0" y="374" text-anchor="middle">0 s</text>
+<line x1="202.0" y1="356" x2="202.0" y2="360" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s m" x="202.0" y="374" text-anchor="middle">2 s</text>
+<line x1="326.0" y1="356" x2="326.0" y2="360" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s m" x="326.0" y="374" text-anchor="middle">4 s</text>
+<line x1="450.0" y1="356" x2="450.0" y2="360" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s m" x="450.0" y="374" text-anchor="middle">6 s</text>
+<line x1="574.0" y1="356" x2="574.0" y2="360" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s m" x="574.0" y="374" text-anchor="middle">8 s</text>
+<line x1="698.0" y1="356" x2="698.0" y2="360" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<text class="s m" x="698.0" y="374" text-anchor="middle">10 s</text>
+<text class="s m" x="698" y="396" text-anchor="end">Seconds to first sound, first turn, median</text>
+<line x1="167.7" y1="307.3" x2="391.4" y2="135.6" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="162.9" cy="311.0" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2.6 2.6"/>
+<circle cx="397.3" cy="131.0" r="5.5"/>
+<line x1="213.0" y1="115.9" x2="582.0" y2="111.1" stroke="currentColor" stroke-width="2"/>
+<circle cx="207.0" cy="116.0" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="589.5" cy="111.0" r="5.5"/>
+<line x1="217.2" y1="75.1" x2="303.7" y2="62.1" stroke="currentColor" stroke-width="2"/>
+<circle cx="211.3" cy="76.0" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="311.1" cy="61.0" r="5.5"/>
+<text class="l" x="174.9" y="327.0"><tspan class="t">gemma4:12b</tspan> off: 39</text>
+<text class="s" x="174.9" y="344.0">1.4 s is the median of the 47 of 90 first turns with any sound</text>
+<text class="l" x="409.3" y="147.0">on: 75 at 5.2 s</text>
+<text class="l" x="196.0" y="131.0" text-anchor="end">off: 78</text>
+<text class="l" x="589.5" y="97.0" text-anchor="middle"><tspan class="t">gemma4:31b</tspan> on: 79 at 8.3 s</text>
+<text class="l" x="200.3" y="80.0" text-anchor="end">off: 86</text>
+<text class="l" x="323.1" y="62.0"><tspan class="t">qwen3.8:27b</tspan> low: 89 at 3.8 s</text>
+</g></svg>

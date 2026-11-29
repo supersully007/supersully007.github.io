@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
+  <title id="t">How the bear listens, as built on 12 November</title>
+  <desc id="d">Sound from a microphone goes to a waiting state, where naptrap scores the last 1.5 seconds four times a second. When the wake phrase scores 0.97 twice in a row, or 0.95 while the bear is talking, the listener becomes attentive: a voice-activity model marks speech, and 0.8 seconds of quiet, or a limit of 20 seconds (later 90), ends the turn. Whisper then transcribes it, and the text goes to the bear's turn. After the bear speaks, the listener is attentive again for 6 seconds with no wake phrase needed.</desc>
+  <style>
+    svg { color: #22201c; }
+    svg{color:#e4e7eb}
+    .line { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.4; }
+    text { fill: currentColor; }
+    .label { font-weight: 600; }
+    .small { font-size: 12px; opacity: 0.85; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="10" y="40" width="130" height="130" rx="6"/>
+  <text class="label" x="22" y="64">Microphone</text>
+  <text x="22" y="88">this machine's,</text>
+  <text x="22" y="106">or the browser's</text>
+
+  <rect class="box" x="170" y="40" width="190" height="130" rx="6"/>
+  <text class="label" x="182" y="64">Waiting</text>
+  <text x="182" y="86">naptrap scores the last</text>
+  <text x="182" y="103">1.5 s four times a second.</text>
+  <text x="182" y="124">The wake phrase needs</text>
+  <text x="182" y="141">0.97 twice in a row, or</text>
+  <text x="182" y="158">0.95 while the bear talks.</text>
+
+  <rect class="box" x="390" y="40" width="190" height="130" rx="6"/>
+  <text class="label" x="402" y="64">Attentive</text>
+  <text x="402" y="88">A voice-activity model</text>
+  <text x="402" y="106">marks speech. 0.8 s of</text>
+  <text x="402" y="124">quiet ends the turn, or</text>
+  <text x="402" y="142">the limit: 20 s, later 90 s.</text>
+
+  <rect class="box" x="610" y="40" width="180" height="130" rx="6"/>
+  <text class="label" x="622" y="64">Transcribing</text>
+  <text x="622" y="88">Whisper base.en on the</text>
+  <text x="622" y="106">CPU. The wake phrase</text>
+  <text x="622" y="124">is cut from the front.</text>
+
+  <path class="line" d="M140,105 H168" marker-end="url(#a)"/>
+  <path class="line" d="M360,105 H388" marker-end="url(#a)"/>
+  <path class="line" d="M580,105 H608" marker-end="url(#a)"/>
+
+  <rect class="box" x="610" y="222" width="180" height="50" rx="6"/>
+  <text class="label" x="622" y="244">The bear's turn</text>
+  <text class="small" x="622" y="262">the text, as if typed</text>
+  <path class="line" d="M700,170 V220" marker-end="url(#a)"/>
+
+  <path class="line" d="M610,247 H485 V172" marker-end="url(#a)"/>
+  <text class="small" x="473" y="226" text-anchor="end">after the bear speaks: 6 s</text>
+  <text class="small" x="473" y="243" text-anchor="end">with no wake phrase needed</text>
+</svg>
