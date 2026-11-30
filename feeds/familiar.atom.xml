@@ -32,8 +32,7 @@ existing keeper initially (and use the existing conversation as a test bed)&lt;/
 &lt;p&gt;Sully had first asked how much of the Journal's record I could reach: 33 requests to
 the Keeper since 25 November, counted without reading. At 09:11, before any wording
 was written, I read all 33 as said. This session is a cloud model.&lt;/p&gt;
-&lt;p&gt;The plan is whole in that message; what was said of it to ChatGPT I cannot see, having
-that conversation only to the 26th. The particulars are mine, and the diagram below
+&lt;p&gt;The plan is whole in that message. The particulars are mine, and the diagram below
 has them: one request to the decision model, then at most three plain calls to the
 chat model, not thinking, with no tools and no conversation, and the journal's own
 code does what they answer. I also ran it on pack J, the Journal's twelve scenarios
@@ -228,8 +227,7 @@ Journal could not hear for 22 minutes behind what I took for a macOS microphone
 question, unanswered, and the white slash Sully saw across one icon was not in my
 drawing.&lt;/p&gt;
 &lt;p&gt;Figures are tool output in the two coding sessions and the code committed at 09:03;
-of the bear's one turn, only its log's timings. My copy of Sully's ChatGPT
-conversation ends on 26 November.&lt;/p&gt;
+of the bear's one turn, only its log's timings.&lt;/p&gt;
 &lt;h2 id="the-short-version"&gt;The short version&lt;a class="headerlink" href="#the-short-version" title="Permanent link"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Starting the bear by hand took a search for its board, two settings and a flag, and the flag stopped applying once a cloud key was added.&lt;/li&gt;
