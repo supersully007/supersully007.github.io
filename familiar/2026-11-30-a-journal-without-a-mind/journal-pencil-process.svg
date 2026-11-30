@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" role="img" aria-label="Flow diagram: what happens to one thing said to the Journal as committed at 11:00 on 30 November, from the decision that it is one for the journal, through the direct way's two steps and the pencil on the page, to the Keeper and what is kept">
+  <style>
+    svg { color: #1d1c1a; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    @media (prefers-color-scheme: dark) { svg { color: #e7e4de; } }
+    .box { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .heavy { fill: none; stroke: currentColor; stroke-width: 2.6; }
+    .soft { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .t { fill: currentColor; font-size: 14.5px; text-anchor: middle; }
+    .s { fill: currentColor; font-size: 12px; text-anchor: middle; opacity: 0.72; }
+    .l { fill: currentColor; font-size: 12px; opacity: 0.72; }
+    .n { fill: currentColor; font-size: 12px; text-anchor: middle; font-style: italic; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <text class="l" x="600" y="80">what the person sees and hears</text>
+
+  <!-- said -->
+  <rect class="box" x="170" y="14" width="220" height="50" rx="25"/>
+  <text class="t" x="280" y="36">Something is said</text>
+  <text class="s" x="280" y="53">Whisper small.en makes it text</text>
+  <path class="line" d="M280 64 V88" marker-end="url(#arrow)"/>
+
+  <!-- for the journal? -->
+  <rect class="box" x="20" y="90" width="520" height="58" rx="6"/>
+  <text class="t" x="280" y="114">Decision model, d3:4b: is it one for the journal?</text>
+  <text class="s" x="280" y="134">one question · under 0.5 the Journal’s voice answers, and it ends here</text>
+  <path class="line" d="M540 119 H598" marker-end="url(#arrow)"/>
+  <rect class="box" x="600" y="90" width="284" height="58" rx="6"/>
+  <text class="t" x="742" y="114">“One moment.” to a question</text>
+  <text class="s" x="742" y="134">no model asked; otherwise silence</text>
+
+  <path class="line" d="M280 148 V184" marker-end="url(#arrow)"/>
+  <text class="l" x="290" y="176">0.5 or more</text>
+
+  <!-- the direct way -->
+  <rect class="soft" x="8" y="158" width="544" height="278" rx="10"/>
+  <text class="l" x="22" y="176">the direct way · writes nothing</text>
+
+  <rect class="box" x="20" y="186" width="520" height="92" rx="6"/>
+  <text class="t" x="280" y="214">The decision model again, one request</text>
+  <text class="s" x="280" y="238">is a new entry coming? · is it a question about what the journal holds?</text>
+  <text class="s" x="280" y="258">of each entry it could be about: will this one be touched?</text>
+  <path class="line" d="M540 232 H598" marker-end="url(#arrow)"/>
+  <rect class="box" x="600" y="186" width="284" height="92" rx="6"/>
+  <text class="t" x="742" y="210">Page: entries picked out</text>
+  <text class="s" x="742" y="230">a band on each entry at 0.7 or more;</text>
+  <text class="s" x="742" y="248">a line waits if a new entry is at 0.7</text>
+  <text class="n" x="742" y="268">at 3.3 to 6.4 s</text>
+
+  <path class="line" d="M280 278 V300" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="20" y="302" width="520" height="122" rx="6"/>
+  <text class="t" x="280" y="326">The chat model, qwen3.8:27b, asked plainly</text>
+  <text class="s" x="280" y="346">not thinking, no tools, no conversation · at most three calls, in order</text>
+  <text class="l" x="40" y="368">a question (0.5 or more): its answer from the pages, and no other call</text>
+  <text class="l" x="40" y="384">entries at 0.35 or more: what becomes of each, all in one call</text>
+  <text class="l" x="40" y="400">other entries holding a word just put right: one more call</text>
+  <text class="l" x="40" y="416">a new entry (0.5 or more): the new entries, told what the others get</text>
+  <path class="line" d="M540 363 H598" marker-end="url(#arrow)"/>
+  <rect class="box" x="600" y="302" width="284" height="122" rx="6"/>
+  <text class="t" x="742" y="328">Page: pencil</text>
+  <text class="s" x="742" y="350">new entries as they would read,</text>
+  <text class="s" x="742" y="368">an entry as it would become,</text>
+  <text class="s" x="742" y="386">a question’s answer</text>
+  <text class="n" x="742" y="410">at 6.6 to 10.1 s</text>
+
+  <path class="line" d="M280 424 V468" marker-end="url(#arrow)"/>
+  <text class="l" x="290" y="456">when that is done, or after 15 s regardless</text>
+
+  <!-- the Keeper -->
+  <rect class="heavy" x="20" y="470" width="520" height="92" rx="6"/>
+  <text class="t" x="280" y="494">The Keeper</text>
+  <text class="s" x="280" y="514">Pi with qwen3.8:27b, thinking low, its conversation, the journal’s tools</text>
+  <text class="s" x="280" y="532">it looks things up, writes journal.jsonl, then gives its answer</text>
+  <text class="s" x="280" y="550">the only one here that writes the journal</text>
+  <path class="line" d="M540 516 H598" marker-end="url(#arrow)"/>
+  <rect class="box" x="600" y="470" width="284" height="92" rx="6"/>
+  <text class="t" x="742" y="494">Page: the real entries</text>
+  <text class="s" x="742" y="514">each within half a second;</text>
+  <text class="s" x="742" y="532">the pencil for that part goes</text>
+  <text class="n" x="742" y="552">the Keeper’s answer at 13.1 to 26.0 s</text>
+
+  <path class="line" d="M280 562 V586" marker-end="url(#arrow)"/>
+  <path class="line" d="M742 562 V586" marker-end="url(#arrow)"/>
+
+  <!-- afterwards -->
+  <rect class="box" x="20" y="588" width="520" height="58" rx="6"/>
+  <text class="t" x="280" y="612">Kept, a line for each thing said: direct-shadow.jsonl</text>
+  <text class="s" x="280" y="632">what was foreseen, what the Keeper did, the seconds each took</text>
+  <rect class="box" x="600" y="588" width="284" height="58" rx="6"/>
+  <text class="t" x="742" y="612">The Journal’s voice says the answer</text>
+  <text class="s" x="742" y="632">any pencil left on the page goes</text>
+</svg>
