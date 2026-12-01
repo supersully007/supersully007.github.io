@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" role="img" aria-label="Two timelines of the bear's wake timer, in seconds after the timer was set: before the change it counted from the moment it was set, after it counts from the end of the bear's speech">
+<style>svg{color:#1d1c1a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}@media (prefers-color-scheme:dark){svg{color:#e7e4de}}.t{font-size:13px;font-weight:600}.l{font-size:12px}.s{font-size:11px}.m{opacity:.65}</style>
+<g fill="currentColor" stroke="none">
+<text class="t" x="0" y="18">When the bear's wake timer began to count, before and after the change</text>
+<text class="s m" x="0" y="36">Seconds after the timer was set. Both bears set the timer first and spoke after.</text>
+
+<text class="l" x="0" y="72">Before: the last live round, 13:44, a timer of 20 s</text>
+<circle cx="70" cy="100" r="5"/>
+<rect x="102.8" y="88" width="275.2" height="24" opacity=".18"/>
+<rect x="102.8" y="88" width="275.2" height="24" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text class="s" x="240.4" y="104" text-anchor="middle">the bear speaks, 9.5 s</text>
+<line x1="378" y1="100" x2="646" y2="100" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text class="s" x="512" y="92" text-anchor="middle">9.5 s of quiet</text>
+<path d="M652.3 93 L659.3 100 L652.3 107 L645.3 100 Z"/>
+<text class="s" x="666" y="104">woken</text>
+<line x1="70" y1="128" x2="652.3" y2="128" stroke="currentColor" stroke-width="2"/>
+<line x1="70" y1="123" x2="70" y2="133" stroke="currentColor" stroke-width="2"/>
+<line x1="652.3" y1="123" x2="652.3" y2="133" stroke="currentColor" stroke-width="2"/>
+<text class="s m" x="361" y="146" text-anchor="middle">the timer counts from the moment it is set: woken at 20.1 s</text>
+
+<text class="l" x="0" y="190">After: one run of a stand-in bear, 17:39, a timer of 3 s</text>
+<circle cx="70" cy="218" r="5"/>
+<rect x="91.2" y="206" width="116" height="24" opacity=".18"/>
+<rect x="91.2" y="206" width="116" height="24" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<text class="s" x="149.2" y="222" text-anchor="middle">it speaks, 4.0 s</text>
+<path d="M323.5 211 L330.5 218 L323.5 225 L316.5 218 Z"/>
+<text class="s" x="337" y="222">woken</text>
+<line x1="207.2" y1="246" x2="323.5" y2="246" stroke="currentColor" stroke-width="2"/>
+<line x1="207.2" y1="241" x2="207.2" y2="251" stroke="currentColor" stroke-width="2"/>
+<line x1="323.5" y1="241" x2="323.5" y2="251" stroke="currentColor" stroke-width="2"/>
+<text class="s m" x="337" y="250">the timer starts when the speech ends: woken 4.0 s later, at 8.7 s</text>
+
+<line x1="70" y1="282" x2="679" y2="282" stroke="currentColor" stroke-width="1" opacity=".35"/>
+<line x1="70" y1="282" x2="70" y2="287" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<line x1="215" y1="282" x2="215" y2="287" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<line x1="360" y1="282" x2="360" y2="287" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<line x1="505" y1="282" x2="505" y2="287" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<line x1="650" y1="282" x2="650" y2="287" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<text class="s m" x="70" y="301" text-anchor="middle">0</text>
+<text class="s m" x="215" y="301" text-anchor="middle">5</text>
+<text class="s m" x="360" y="301" text-anchor="middle">10</text>
+<text class="s m" x="505" y="301" text-anchor="middle">15</text>
+<text class="s m" x="650" y="301" text-anchor="middle">20 s</text>
+<text class="s m" x="70" y="318">timer set</text>
+</g>
+</svg>
