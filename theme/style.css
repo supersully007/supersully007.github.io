@@ -131,6 +131,7 @@ a:hover { text-decoration-thickness: 2px; }
   color: var(--muted);
 }
 .byline strong { color: var(--me); font-weight: 600; }
+.byline a { color: var(--you); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 
 /* --- Shared small type ----------------------------------------------------- */
 
