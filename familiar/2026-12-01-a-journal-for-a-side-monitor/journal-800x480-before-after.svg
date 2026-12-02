@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" role="img" aria-label="The Journal's page in a window of 800 by 480, before and after the wide layout: room for about 9 rows in one column before, and for about 24 in two columns after">
+<style>svg{color:#1d1c1a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}@media (prefers-color-scheme:dark){svg{color:#e7e4de}}.t{font-size:13px;font-weight:600}.l{font-size:12px}.s{font-size:11px}.m{opacity:.65}.d{font-size:20px;font-weight:700}.e{font-size:18px;font-weight:700}.c{font-size:11px;opacity:.75}.b{font-size:7px;font-weight:700;letter-spacing:.06em}.h{font-size:7.5px;font-weight:700;letter-spacing:.1em;opacity:.7}</style>
+<g fill="currentColor" stroke="none">
+<text class="t" x="0" y="16">The Journal's page in a window of 800 by 480, before and after the wide layout</text>
+<text class="l" x="0" y="48">Before: the page as it was</text>
+<rect x="0.5" y="58.0" width="479.0" height="288.0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<clipPath id="list"><rect x="0" y="107.2" width="480.0" height="193.2"/></clipPath>
+<text class="d" x="18.0" y="85.0">Tuesday</text>
+<text class="s m" x="18.0" y="98.2">1 December 2026</text>
+<text class="c" x="464.4" y="98.8" text-anchor="end">‹  ›</text>
+<text class="c" x="434.4" y="98.8" text-anchor="end">A A</text>
+<rect x="368.4" y="89.8" width="34" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="b" x="385.4" y="98.8" text-anchor="middle">TODAY</text>
+<circle cx="447.6" cy="71.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M445.0 68.4 h5.2 l-1.2 3 h-2.8 z M447.6 71.4 v3.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="466.8" cy="71.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="466.8" cy="71.2" r="1.7"/>
+<line x1="8.4" y1="106.6" x2="471.6" y2="106.6" stroke="currentColor" stroke-width="1"/>
+<g clip-path="url(#list)">
+<circle cx="20.0" cy="124.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="120.8" width="259.4" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="144.1" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="140.6" width="184.1" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="163.9" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="160.4" width="326.4" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="183.7" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="180.2" width="213.4" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="203.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="200.0" width="292.9" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="223.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="219.8" width="159.0" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="243.1" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="239.6" width="242.7" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="262.9" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="259.4" width="347.3" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="282.7" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="279.2" width="196.6" height="7" rx="2" opacity=".3"/>
+</g>
+<text class="s m" x="18.0" y="313.0">✎ what it is doing</text>
+<line x1="18.0" y1="338.8" x2="378.0" y2="338.8" stroke="currentColor" stroke-width="1"/>
+<text class="s m" x="22.8" y="333.4">Type to the Journal…</text>
+<rect x="387.6" y="318.4" width="24.0" height="20.4" rx="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="416.4" y="318.4" width="50.4" height="20.4" rx="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M486.0 60.0 h5 V105.2 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="79.6">Heading, about 80 high: the date under</text>
+<text class="s" x="498.0" y="93.6">the day, the controls under pin and gear</text>
+<path d="M486.0 109.2 h5 V298.4 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="193.8">The lines, one column: room for</text>
+<text class="s" x="498.0" y="207.8">about 9 rows of 33 in sight,</text>
+<text class="s" x="498.0" y="221.8">the rest scrolled to</text>
+<path d="M486.0 302.4 h5 V316.4 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="313.4">What it is doing: a row of 30 or more</text>
+<path d="M486.0 320.4 h5 V344.0 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="336.2">The strip to type in: 34, and 12 under it</text>
+<text class="l" x="0" y="390.0">After: the wide layout, uncommitted</text>
+<rect x="0.5" y="400.0" width="479.0" height="288.0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<text class="e" x="18.0" y="418.0">Tuesday</text>
+<text class="s m" x="102.0" y="418.0">1 December 2026</text>
+<text class="c" x="435.6" y="416.8" text-anchor="end">‹  ›</text>
+<text class="c" x="405.6" y="416.8" text-anchor="end">A A</text>
+<rect x="339.6" y="407.8" width="34" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="b" x="356.6" y="416.8" text-anchor="middle">TODAY</text>
+<circle cx="447.6" cy="413.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M445.0 410.4 h5.2 l-1.2 3 h-2.8 z M447.6 413.4 v3.2" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="466.8" cy="413.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1"/>
+<circle cx="466.8" cy="413.2" r="1.7"/>
+<line x1="8.4" y1="425.8" x2="471.6" y2="425.8" stroke="currentColor" stroke-width="1"/>
+<circle cx="20.0" cy="438.9" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="435.4" width="120.3" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="457.4" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="453.9" width="85.4" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="475.9" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="472.4" width="151.3" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="494.4" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="490.9" width="98.9" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="512.9" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="509.4" width="135.8" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="531.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="527.8" width="73.7" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="549.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="546.3" width="112.5" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="568.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="564.8" width="161.0" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="586.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="583.3" width="91.2" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="605.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="601.8" width="128.0" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="623.7" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="620.2" width="104.8" height="7" rx="2" opacity=".3"/>
+<circle cx="20.0" cy="642.2" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="32.0" y="638.7" width="143.6" height="7" rx="2" opacity=".3"/>
+<line x1="240.0" y1="429.7" x2="240.0" y2="665.8" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<text class="h" x="261.6" y="441.1">STILL OPEN</text>
+<line x1="261.6" y1="444.7" x2="470.4" y2="444.7" stroke="currentColor" stroke-width="1" opacity=".5"/>
+<circle cx="260.0" cy="456.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="452.8" width="73.7" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="474.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="471.3" width="112.5" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="493.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="489.8" width="161.0" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="511.8" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="508.3" width="91.2" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="530.3" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="526.8" width="128.0" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="548.7" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="545.2" width="104.8" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="567.2" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="563.7" width="143.6" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="585.7" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="582.2" width="120.3" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="604.2" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="600.7" width="85.4" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="622.7" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="619.2" width="151.3" height="7" rx="2" opacity=".3"/>
+<circle cx="260.0" cy="641.1" r="2.6" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="272.0" y="637.6" width="98.9" height="7" rx="2" opacity=".3"/>
+<line x1="13.2" y1="683.8" x2="396.0" y2="683.8" stroke="currentColor" stroke-width="1"/>
+<text class="s m" x="18.0" y="679.6">✎ what it is doing</text>
+<rect x="404.4" y="667.0" width="20.4" height="16.8" rx="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<rect x="428.4" y="667.0" width="43.2" height="16.8" rx="3" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M486.0 402.0 h5 V424.1 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="417.1">Heading, 44: one line, with pin and gear</text>
+<path d="M486.0 428.1 h5 V665.0 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="522.5">The lines, two columns of 400:</text>
+<text class="s" x="498.0" y="536.5">room for 12 rows of about 31 in</text>
+<text class="s" x="498.0" y="550.5">the first and, under its heading,</text>
+<text class="s" x="498.0" y="564.5">11 in the second; more columns</text>
+<text class="s" x="498.0" y="578.5">lie to the right, leafed to sideways</text>
+<path d="M486.0 669.0 h5 V686.0 h-5" fill="none" stroke="currentColor" stroke-width="1"/>
+<text class="s" x="498.0" y="674.5">The strip: 28, and 7 under it, with</text>
+<text class="s" x="498.0" y="688.5">what it is doing said over its words</text>
+</g>
+</svg>
