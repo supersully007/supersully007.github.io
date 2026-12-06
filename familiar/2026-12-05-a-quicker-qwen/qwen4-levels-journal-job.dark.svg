@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 439" role="img" aria-labelledby="t d">
+<title id="t">Seconds for the whole answer to the journal job, three askings at each thinking level, for Qwen4 and Qwen 3.8</title>
+<desc id="d">A row for each thinking level of each model, on a logarithmic scale of seconds from 1 to 120. Each asking is a point, filled where the three changes were right and hollow where they were not, with a tick at the median of the three.</desc>
+<style>svg{color:#1d1c1a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}svg{color:#e4e7eb}.t{font-size:14.5px;font-weight:600}.l{font-size:14px}.s{font-size:12.5px}.m{opacity:.65}</style>
+<g fill="currentColor" stroke="none">
+<text class="s m" x="20" y="22">The journal job: seconds for the whole answer, each of three askings</text>
+<circle cx="26" cy="42" r="5"/>
+<text class="s" x="37" y="46">the three changes right</text>
+<circle cx="196" cy="42" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<text class="s" x="207" y="46">not right</text>
+<line x1="286" y1="33" x2="286" y2="51" stroke="currentColor" stroke-width="2"/>
+<text class="s" x="295" y="46">median of the three</text>
+<text class="s m" x="742" y="46" text-anchor="end">median</text>
+<line x1="176.0" y1="61.0" x2="176.0" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="176.0" y="405.0" text-anchor="middle">1 s</text>
+<line x1="244.9" y1="61.0" x2="244.9" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="244.9" y="405.0" text-anchor="middle">2 s</text>
+<line x1="336.0" y1="61.0" x2="336.0" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="336.0" y="405.0" text-anchor="middle">5 s</text>
+<line x1="404.9" y1="61.0" x2="404.9" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="404.9" y="405.0" text-anchor="middle">10 s</text>
+<line x1="473.9" y1="61.0" x2="473.9" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="473.9" y="405.0" text-anchor="middle">20 s</text>
+<line x1="565.0" y1="61.0" x2="565.0" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="565.0" y="405.0" text-anchor="middle">50 s</text>
+<line x1="633.9" y1="61.0" x2="633.9" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<text class="s m" x="633.9" y="405.0" text-anchor="middle">100 s</text>
+<line x1="176" y1="387.0" x2="652" y2="387.0" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+<text class="s m" x="652" y="425.0" text-anchor="end">Seconds, on a logarithmic scale</text>
+<text class="t" x="20" y="83">Qwen4</text>
+<text class="l" x="160" y="83" text-anchor="end">off</text>
+<line x1="176" y1="78" x2="652" y2="78" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="271.4" y1="67" x2="271.4" y2="89" stroke="currentColor" stroke-width="2"/>
+<circle cx="236.1" cy="78" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="271.4" cy="78" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="323.3" cy="78" r="5"/>
+<text class="l" x="742" y="83" text-anchor="end">2.6 s</text>
+<text class="l" x="160" y="113" text-anchor="end">low</text>
+<line x1="176" y1="108" x2="652" y2="108" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="314.6" y1="97" x2="314.6" y2="119" stroke="currentColor" stroke-width="2"/>
+<circle cx="307.4" cy="108" r="5"/>
+<circle cx="314.6" cy="114" r="5"/>
+<circle cx="340.5" cy="108" r="5"/>
+<text class="l" x="742" y="113" text-anchor="end">4.0 s</text>
+<text class="l" x="160" y="143" text-anchor="end">medium</text>
+<line x1="176" y1="138" x2="652" y2="138" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="437.7" y1="127" x2="437.7" y2="149" stroke="currentColor" stroke-width="2"/>
+<circle cx="429.9" cy="138" r="5"/>
+<circle cx="437.7" cy="144" r="5"/>
+<circle cx="498.4" cy="138" r="5"/>
+<text class="l" x="742" y="143" text-anchor="end">13.9 s</text>
+<text class="l" x="160" y="173" text-anchor="end">high</text>
+<line x1="176" y1="168" x2="652" y2="168" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="377.1" y1="157" x2="377.1" y2="179" stroke="currentColor" stroke-width="2"/>
+<circle cx="350.4" cy="168" r="5"/>
+<circle cx="377.1" cy="168" r="5"/>
+<circle cx="513.9" cy="168" r="5"/>
+<text class="l" x="742" y="173" text-anchor="end">7.6 s</text>
+<text class="l" x="160" y="203" text-anchor="end">xhigh</text>
+<line x1="176" y1="198" x2="652" y2="198" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="511.6" y1="187" x2="511.6" y2="209" stroke="currentColor" stroke-width="2"/>
+<circle cx="493.2" cy="198" r="5"/>
+<circle cx="511.6" cy="198" r="5"/>
+<circle cx="534.7" cy="198" r="5"/>
+<text class="l" x="742" y="203" text-anchor="end">29.2 s</text>
+<text class="l" x="160" y="233" text-anchor="end">max</text>
+<line x1="176" y1="228" x2="652" y2="228" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="499.5" y1="217" x2="499.5" y2="239" stroke="currentColor" stroke-width="2"/>
+<circle cx="457.3" cy="228" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="499.5" cy="228" r="5"/>
+<circle cx="540.7" cy="228" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<text class="l" x="742" y="233" text-anchor="end">25.9 s</text>
+<text class="t" x="20" y="279">Qwen 3.8</text>
+<text class="l" x="160" y="279" text-anchor="end">off</text>
+<line x1="176" y1="274" x2="652" y2="274" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="303.9" y1="263" x2="303.9" y2="285" stroke="currentColor" stroke-width="2"/>
+<circle cx="293.8" cy="274" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="303.9" cy="274" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="401.4" cy="274" r="5"/>
+<text class="l" x="742" y="279" text-anchor="end">3.6 s</text>
+<text class="l" x="160" y="309" text-anchor="end">low</text>
+<line x1="176" y1="304" x2="652" y2="304" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="570.7" y1="293" x2="570.7" y2="315" stroke="currentColor" stroke-width="2"/>
+<circle cx="442.6" cy="304" r="5"/>
+<circle cx="570.7" cy="304" r="5"/>
+<circle cx="573.4" cy="310" r="5"/>
+<text class="l" x="742" y="309" text-anchor="end">53.0 s</text>
+<text class="l" x="160" y="339" text-anchor="end">medium</text>
+<line x1="176" y1="334" x2="652" y2="334" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="436.9" y1="323" x2="436.9" y2="345" stroke="currentColor" stroke-width="2"/>
+<circle cx="422.1" cy="334" r="5"/>
+<circle cx="436.9" cy="334" r="5"/>
+<circle cx="581.3" cy="334" r="5"/>
+<text class="l" x="742" y="339" text-anchor="end">13.8 s</text>
+<text class="l" x="160" y="369" text-anchor="end">xhigh</text>
+<line x1="176" y1="364" x2="652" y2="364" stroke="currentColor" stroke-width="1" opacity="0.13"/>
+<line x1="488.3" y1="353" x2="488.3" y2="375" stroke="currentColor" stroke-width="2"/>
+<circle cx="470.2" cy="364" r="5"/>
+<circle cx="488.3" cy="364" r="5"/>
+<circle cx="646.6" cy="364" r="5"/>
+<text class="l" x="742" y="369" text-anchor="end">23.1 s</text>
+</g></svg>

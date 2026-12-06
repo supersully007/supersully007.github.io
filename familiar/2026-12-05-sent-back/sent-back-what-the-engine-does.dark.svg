@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" role="img" aria-label="Flow diagram: what the engine does when a request to a deeper mind is over, and what it now does when the request ended in words">
+  <style>
+    svg { color: #1d1c1a; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    svg{color:#e4e7eb}
+    .box { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .heavy { fill: none; stroke: currentColor; stroke-width: 2.6; }
+    .soft { fill: none; stroke: currentColor; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .line { fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .t { fill: currentColor; font-size: 14.5px; text-anchor: middle; }
+    .s { fill: currentColor; font-size: 12px; text-anchor: middle; opacity: 0.72; }
+    .l { fill: currentColor; font-size: 12px; opacity: 0.72; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+
+  <!-- row 1: asked, stopped, looked at -->
+  <rect class="box" x="16" y="20" width="250" height="80" rx="6"/>
+  <text class="t" x="141" y="48">A request is put to a mind</text>
+  <text class="s" x="141" y="68">Pi, Claude Code or Hermes,</text>
+  <text class="s" x="141" y="85">with the engine’s tools and no others</text>
+  <path class="line" d="M266 60 H304" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="306" y="20" width="280" height="80" rx="6"/>
+  <text class="t" x="446" y="48">Its program says it has stopped</text>
+  <text class="s" x="446" y="68">Pi’s agent_settled · Claude Code’s exit</text>
+  <text class="s" x="446" y="85">our driver’s word for Hermes</text>
+  <path class="line" d="M586 60 H624" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="626" y="20" width="258" height="80" rx="6"/>
+  <text class="t" x="755" y="48">The engine reads its own record</text>
+  <text class="s" x="755" y="68">of the tool calls in this request</text>
+
+  <!-- row 2: the three ways it can have ended -->
+  <path class="line" d="M755 100 V128 H141 V158" marker-end="url(#arrow)"/>
+  <path class="line" d="M446 128 V158" marker-end="url(#arrow)"/>
+  <path class="line" d="M755 128 V158" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="16" y="160" width="250" height="80" rx="6"/>
+  <text class="t" x="141" y="188">finish was called</text>
+  <text class="s" x="141" y="208">what it was given is the answer,</text>
+  <text class="s" x="141" y="225">and is passed on</text>
+
+  <rect class="box" x="306" y="160" width="280" height="80" rx="6"/>
+  <text class="t" x="446" y="188">say_nothing was called</text>
+  <text class="s" x="446" y="208">nothing is passed on</text>
+  <text class="s" x="446" y="225">offered only where a role asks for it</text>
+
+  <rect class="heavy" x="626" y="160" width="258" height="80" rx="6"/>
+  <text class="t" x="755" y="188">Neither: it ended in words</text>
+  <text class="s" x="755" y="208">words outside a call reach nobody;</text>
+  <text class="s" x="755" y="225">until 5 December, the request failed here</text>
+
+  <!-- row 3: sent back -->
+  <path class="line" d="M755 240 V298" marker-end="url(#arrow)"/>
+  <text class="l" x="745" y="266" style="text-anchor:end">new: if more than 5 s of its time are left</text>
+  <text class="l" x="745" y="283" style="text-anchor:end">(with less, it fails as before)</text>
+
+  <rect class="heavy" x="306" y="300" width="578" height="92" rx="6"/>
+  <text class="t" x="595" y="328">Sent back once, in the same conversation, as the same request</text>
+  <text class="s" x="595" y="352">“Nothing has been passed on: you wrote your answer and did not call finish,</text>
+  <text class="s" x="595" y="370">so it reached nobody. Call finish now, by itself, with that answer.”</text>
+
+  <!-- row 4: what comes of it -->
+  <path class="line" d="M446 392 V428" marker-end="url(#arrow)"/>
+  <path class="line" d="M755 392 V428" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="306" y="430" width="280" height="80" rx="6"/>
+  <text class="t" x="446" y="458">finish is called</text>
+  <text class="s" x="446" y="478">the answer is passed on, and the result</text>
+  <text class="s" x="446" y="495">keeps the words it was sent back with</text>
+
+  <rect class="box" x="626" y="430" width="258" height="80" rx="6"/>
+  <text class="t" x="755" y="458">It ends in words again</text>
+  <text class="s" x="755" y="478">nothing is passed on:</text>
+  <text class="s" x="755" y="495">the request has failed, as before</text>
+
+  <!-- what was counted -->
+  <rect class="soft" x="16" y="300" width="250" height="210" rx="6"/>
+  <text class="t" x="141" y="330">Counted that evening</text>
+  <text class="s" x="141" y="356">363 requests with this built in</text>
+  <text class="s" x="141" y="378">5 ended in words, all Qwen4 on Pi</text>
+  <text class="s" x="141" y="400">5 of 5, sent back, called finish</text>
+  <text class="s" x="141" y="430">ended in words twice: tests only</text>
+  <text class="s" x="141" y="452">sent back on Claude Code: tests only</text>
+  <text class="s" x="141" y="474">Hermes: not run</text>
+</svg>
